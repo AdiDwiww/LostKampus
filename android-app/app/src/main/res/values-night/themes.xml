@@ -1,0 +1,31 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <style name="Theme.LOSTCAMPUS" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="android:windowBackground">@drawable/bg_liquid_canvas</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:editTextColor">@color/text_primary</item>
+        <item name="editTextColor">@color/text_primary</item>
+
+        <item name="android:statusBarColor">@color/canvas_top</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/canvas_bottom</item>
+
+        <item name="materialCardViewStyle">@style/Widget.LOSTCAMPUS.Card</item>
+        <item name="materialButtonStyle">@style/Widget.LOSTCAMPUS.Button</item>
+    </style>
+
+    <style name="Theme.LOSTCAMPUS.Splash" parent="Theme.LOSTCAMPUS">
+        <item name="android:statusBarColor">@color/canvas_top</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

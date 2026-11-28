@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Shield / Campus Badge Base -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M48,8 L16,22 L16,50 C16,70 30,86 48,92 C66,86 80,70 80,50 L80,22 Z" />
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M48,14 L22,26 L22,50 C22,66 33,80 48,85 C63,80 74,66 74,50 L74,26 Z" />
+    <!-- Magnifying Glass & Location Pin Symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,32 C41.4,32 36,37.4 36,44 C36,52.5 48,64 48,64 C48,64 60,52.5 60,44 C60,37.4 54.6,32 48,32 Z M48,48 C45.8,48 44,46.2 44,44 C44,41.8 45.8,40 48,40 C50.2,40 52,41.8 52,44 C52,46.2 50.2,48 48,48 Z" />
+    <!-- Golden Star Accent -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M48,20 L50,25 L55,25 L51,28 L53,33 L48,30 L43,33 L45,28 L41,25 L46,25 Z" />
+</vector>
+

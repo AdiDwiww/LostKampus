@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_liquid_canvas">
+
+    <!-- Full-Bleed Fragment Container so scrolling content glides BEHIND the glass dock -->
+    <FrameLayout
+        android:id="@+id/navHostContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- In-App Floating Liquid Glass Top Notification Banner -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardInAppNotifBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:layout_marginHorizontal="14dp"
+        android:layout_marginTop="12dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/banner_bg"
+        app:cardCornerRadius="22dp"
+        app:cardElevation="10dp"
+        app:strokeColor="@color/banner_border"
+        app:strokeWidth="1.2dp"
+        tools:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="12dp">
+
+            <FrameLayout
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_shortcut_found">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_chat"
+                    app:tint="@color/primary" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvNotifTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/text_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    tools:text="Pesan baru dari Budi" />
+
+                <TextView
+                    android:id="@+id/tvNotifBody"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    tools:text="Berbagi lokasi: Depan Perpustakaan UNRI" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/ivCloseNotifBanner"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Tutup notifikasi"
+                android:padding="4dp"
+                android:src="@drawable/ic_close" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Floating Action Button: Buat Laporan Baru -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabCreateReport"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="18dp"
+        android:layout_marginBottom="98dp"
+        android:backgroundTint="@color/primary"
+        android:contentDescription="@string/title_create_report"
+        android:src="@drawable/ic_add"
+        app:borderWidth="0dp"
+        app:elevation="8dp"
+        app:fabSize="normal"
+        app:hoveredFocusedTranslationZ="10dp"
+        app:pressedTranslationZ="12dp"
+        app:tint="@color/white" />
+
+    <!-- True Liquid Glass Floating Bottom Navigation Capsule -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardBottomNavGlass"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_gravity="bottom"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="14dp"
+        app:cardBackgroundColor="@android:color/transparent"
+        app:cardCornerRadius="34dp"
+        app:cardElevation="10dp"
+        app:strokeColor="@color/glass_rim"
+        app:strokeWidth="1dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_liquid_glass_dock">
+
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/bottomNavigationView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:paddingHorizontal="8dp"
+                app:backgroundTint="@android:color/transparent"
+                app:elevation="0dp"
+                app:itemActiveIndicatorStyle="@style/Widget.LOSTCAMPUS.NavActiveIndicator"
+                app:itemIconSize="22dp"
+                app:itemIconTint="@color/bottom_nav_selector"
+                app:itemRippleColor="@color/glass_nav_active_pill"
+                app:itemTextAppearanceActive="@style/TextAppearance.MaterialComponents.Caption"
+                app:itemTextAppearanceInactive="@style/TextAppearance.MaterialComponents.Caption"
+                app:itemTextColor="@color/bottom_nav_selector"
+                app:labelVisibilityMode="labeled"
+                app:menu="@menu/bottom_nav_menu" />
+        </FrameLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

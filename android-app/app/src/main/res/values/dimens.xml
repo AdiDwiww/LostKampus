@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing System: 4dp/8dp base -->
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_40">40dp</dimen>
+
+    <!-- Component Shapes -->
+    <dimen name="radius_card">16dp</dimen>
+    <dimen name="radius_button">12dp</dimen>
+    <dimen name="radius_input">12dp</dimen>
+    <dimen name="radius_chip">100dp</dimen>
+
+    <!-- Heights -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="input_height">48dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+</resources>
+

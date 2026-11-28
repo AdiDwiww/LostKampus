@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">LOSTCAMPUS</string>
+    <string name="app_tagline">Sistem Informasi Barang Hilang dan Ditemukan Universitas Riau</string>
+    <string name="splash_welcome">Selamat Datang di LOSTCAMPUS</string>
+    <string name="splash_subtext">Temukan barang yang hilang atau laporkan barang yang Anda temukan di lingkungan kampus.</string>
+    <string name="splash_get_started">Mulai Sekarang</string>
+    <string name="splash_next">Lanjut</string>
+
+    <!-- Auth -->
+    <string name="title_login">Masuk ke Akun</string>
+    <string name="login_desc">Gunakan email kampus dan kata sandi Anda</string>
+    <string name="email_hint">Alamat Email (contoh@student.unri.ac.id)</string>
+    <string name="password_hint">Kata Sandi</string>
+    <string name="password_confirm_hint">Konfirmasi Kata Sandi</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar Akun Baru</string>
+    <string name="dont_have_account">Belum punya akun? Daftar sekarang</string>
+    <string name="already_have_account">Sudah punya akun? Masuk</string>
+    <string name="title_register">Pendaftaran Mahasiswa</string>
+    <string name="register_desc">Lengkapi data diri mahasiswa Universitas Riau</string>
+    <string name="name_hint">Nama Lengkap</string>
+    <string name="nim_hint">NIM (Nomor Induk Mahasiswa)</string>
+    <string name="faculty_hint">Fakultas</string>
+    <string name="study_program_hint">Program Studi</string>
+    <string name="phone_hint">Nomor WhatsApp / HP</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_lost">Barang Hilang</string>
+    <string name="nav_found">Barang Temuan</string>
+    <string name="nav_claims">Klaim</string>
+    <string name="nav_chat">Pesan</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_admin">Admin Panel</string>
+
+    <!-- Reports -->
+    <string name="title_create_report">Buat Laporan Baru</string>
+    <string name="title_edit_report">Edit Laporan</string>
+    <string name="report_title_hint">Nama Barang (contoh: Dompet Kulit Cokelat)</string>
+    <string name="report_type_label">Tipe Laporan</string>
+    <string name="type_lost">Barang Hilang</string>
+    <string name="type_found">Barang Ditemukan</string>
+    <string name="category_hint">Pilih Kategori</string>
+    <string name="location_hint">Lokasi Kejadian / Ditemukan</string>
+    <string name="date_hint">Tanggal Kejadian</string>
+    <string name="description_hint">Deskripsi detail barang, ciri-ciri khusus, dll.</string>
+    <string name="btn_submit_report">Kirim Laporan</string>
+    <string name="btn_choose_photo">Pilih Foto Barang</string>
+    <string name="photo_aspect_hint">Disarankan rasio foto portrait 4:5</string>
+    <string name="mark_as_found">Tandai Barang Ditemukan</string>
+
+    <!-- Claims -->
+    <string name="title_claim">Ajukan Klaim Kepemilikan</string>
+    <string name="claim_desc_hint">Jelaskan ciri-ciri khusus kepemilikan Anda yang dapat membuktikan bahwa barang ini milik Anda secara sah (minimal 10 karakter)...</string>
+    <string name="btn_submit_claim">Kirim Pengajuan Klaim</string>
+    <string name="claims_my">Klaim Saya</string>
+    <string name="claims_incoming">Klaim Masuk</string>
+    <string name="btn_accept_claim">Setujui Klaim</string>
+    <string name="btn_reject_claim">Tolak Klaim</string>
+
+    <!-- Chat -->
+    <string name="chat_title">Percakapan</string>
+    <string name="chat_hint">Ketik pesan di sini...</string>
+    <string name="btn_send">Kirim</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Dashboard Petugas Kampus</string>
+    <string name="tab_pending_reports">Laporan Menunggu</string>
+    <string name="tab_all_reports">Semua Laporan</string>
+    <string name="tab_pending_claims">Verifikasi Klaim</string>
+    <string name="btn_approve">Setujui</string>
+    <string name="btn_reject">Tolak</string>
+    <string name="btn_takedown">Takedown</string>
+    <string name="btn_delete">Hapus</string>
+
+    <!-- Common -->
+    <string name="loading">Memuat data...</string>
+    <string name="empty_data">Belum ada data tersedia.</string>
+    <string name="network_error">Gagal terhubung ke server. Periksa koneksi Anda.</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="search_hint">Cari nama barang atau lokasi...</string>
+    <string name="filter_all">Semua</string>
+    <string name="logout_confirm">Apakah Anda yakin ingin keluar?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Batal</string>
+
+    <!-- Share Location & Notifications -->
+    <string name="share_location">Bagikan Lokasi</string>
+    <string name="pick_location_title">Pilih Titik Pertemuan</string>
+    <string name="pick_location_hint">Geser peta untuk menentukan titik bertemu</string>
+    <string name="location_label_hint">Nama tempat (opsional, mis. Depan Perpustakaan UNRI)</string>
+    <string name="btn_send_location">Kirim Lokasi Ini</string>
+    <string name="open_google_maps_route">Buka Rute Google Maps</string>
+    <string name="my_location">Lokasi Saya</string>
+    <string name="notif_channel_chat_name">Pesan Chat LOSTCAMPUS</string>
+    <string name="notif_channel_chat_desc">Notifikasi saat ada pesan baru atau share lokasi masuk</string>
+</resources>
+

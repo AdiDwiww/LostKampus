@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Palette: Luminous Sapphire & Obsidian Liquid Glass (Dark) -->
+    <color name="primary">#5BA3FF</color>
+    <color name="primary_dark">#2563EB</color>
+    <color name="primary_light">#93C5FD</color>
+    <color name="primary_container">#24344D</color>
+    <color name="primary_subtle">#162338</color>
+
+    <color name="secondary">#22D3EE</color>
+    <color name="secondary_dark">#06B6D4</color>
+    <color name="secondary_container">#0F2B38</color>
+
+    <!-- Deep Obsidian Ambient Mesh Canvas (Dark) -->
+    <color name="background">#050811</color>
+    <color name="canvas_top">#0B152B</color>
+    <color name="canvas_mid">#070D1B</color>
+    <color name="canvas_bottom">#04070F</color>
+    <color name="orb_primary">#420EA5E9</color>
+    <color name="orb_secondary">#423B82F6</color>
+
+    <!-- Smoked Translucent Liquid Glass Surfaces (Dark) -->
+    <color name="surface">#A6111B2E</color>
+    <color name="surface_solid">#0F1829</color>
+    <color name="surface_variant">#9919263D</color>
+    <color name="glass_surface">#9E121C30</color>
+    <color name="glass_surface_strong">#CC152138</color>
+    <!-- Bottom Menu Glass Dock: smoked translucent frosted glass -->
+    <color name="glass_dock">#B8101A2E</color>
+    <color name="glass_dock_sheen">#29FFFFFF</color>
+    <color name="glass_nav_active_pill">#335BA3FF</color>
+    <color name="glass_pill">#B31A2740</color>
+    <color name="glass_highlight">#42FFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_rim">#3393C5FD</color>
+    <color name="glass_header_start">#F2091224</color>
+    <color name="glass_header_end">#E6122854</color>
+
+    <color name="card_border">#2B93C5FD</color>
+    <color name="divider">#1AFFFFFF</color>
+
+    <!-- Luminous Crisp Typography -->
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Semantic Status -->
+    <color name="success">#34D399</color>
+    <color name="warning">#FBBF24</color>
+    <color name="error">#F87171</color>
+
+    <color name="status_pending">#FBBF24</color>
+    <color name="status_pending_bg">#CC291E0E</color>
+    <color name="status_proses">#5BA3FF</color>
+    <color name="status_proses_bg">#CC122440</color>
+    <color name="status_selesai">#34D399</color>
+    <color name="status_selesai_bg">#CC0D2820</color>
+    <color name="status_ditolak">#F87171</color>
+    <color name="status_ditolak_bg">#CC2D1318</color>
+
+    <color name="tipe_hilang">#FB7185</color>
+    <color name="tipe_hilang_bg">#D92D131B</color>
+    <color name="tipe_penemuan">#5BA3FF</color>
+    <color name="tipe_penemuan_bg">#D9122440</color>
+
+    <!-- Chat Bubbles -->
+    <color name="bubble_mine">#1D4ED8</color>
+    <color name="bubble_mine_end">#2563EB</color>
+    <color name="bubble_other">#BF162238</color>
+    <color name="bubble_other_border">#33FFFFFF</color>
+
+    <!-- Unread & Notification Banner -->
+    <color name="badge_unread">#EF4444</color>
+    <color name="banner_bg">#E6121D33</color>
+    <color name="banner_border">#4D5BA3FF</color>
+
+    <!-- Neutrals -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="accent">#FBBF24</color>
+</resources>

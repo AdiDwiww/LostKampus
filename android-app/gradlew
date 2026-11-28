@@ -1,0 +1,4 @@
+#!/bin/sh
+# Gradle startup script for POSIX
+exec sh -c 'echo "Use Android Studio or gradle to build"'
+

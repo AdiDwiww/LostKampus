@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base atmospheric gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="@color/canvas_top"
+                android:centerColor="@color/canvas_mid"
+                android:endColor="@color/canvas_bottom"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Top-right luminous cyan refraction orb -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.88"
+                android:centerY="0.08"
+                android:gradientRadius="360dp"
+                android:startColor="@color/orb_primary"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+    <!-- Mid-left soft sapphire refraction orb -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.12"
+                android:centerY="0.34"
+                android:gradientRadius="320dp"
+                android:startColor="@color/orb_secondary"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+</layer-list>
