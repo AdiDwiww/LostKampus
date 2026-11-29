@@ -2,7 +2,7 @@ package com.temuunri.lostcampus.utils
 
 object Constants {
     // URL Ngrok untuk akses multi-device online
-    const val BASE_URL = "https://temerariously-championlike-lia.ngrok-free.dev/"
+    const val BASE_URL = "https://trenchantly-multivane-elle.ngrok-free.dev/"
     const val API_ENDPOINT = "api/"
 
     const val PREF_NAME = "lostcampus_prefs"
