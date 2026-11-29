@@ -19,7 +19,19 @@ class AdminSeeder extends Seeder
 {
     public function run(): void
     {
-        // Buat atau perbarui akun admin pengujian
+        // 1. Akun Admin Default
+        User::updateOrCreate(
+            ['email' => 'admin@lostcampus.com'],
+            [
+                'name'     => 'Admin LostCampus',
+                'email'    => 'admin@lostcampus.com',
+                'password' => Hash::make('admin123'),
+                'role'     => 'admin',
+                'email_verified_at' => now(),
+            ]
+        );
+
+        // 2. Akun Admin TemuUNRI
         User::updateOrCreate(
             ['email' => 'admin@temuunri.test'],
             [
@@ -32,8 +44,11 @@ class AdminSeeder extends Seeder
         );
 
         $this->command->info('✓ Akun admin berhasil dibuat.');
+        $this->command->info('  [Akun 1]');
+        $this->command->info('  Email   : admin@lostcampus.com');
+        $this->command->info('  Password: admin123');
+        $this->command->info('  [Akun 2]');
         $this->command->info('  Email   : admin@temuunri.test');
         $this->command->info('  Password: AdminTemu2024!');
-        $this->command->warn('  PENTING : Ganti password ini setelah pertama kali login!');
     }
 }

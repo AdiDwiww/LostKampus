@@ -87,13 +87,13 @@ goto wait_laravel
 echo       Backend Laravel aktif di port 8000.
 
 echo [5/5] Menghubungkan Ngrok Tunnel Online...
-start "Ngrok Tunnel" cmd /k "ngrok http --domain=temerariously-championlike-lia.ngrok-free.dev http://127.0.0.1:8000"
+start "Ngrok Tunnel" cmd /k "ngrok.exe http --config ngrok.yml --domain=trenchantly-multivane-elle.ngrok-free.dev 8000"
 
 echo.
 echo ========================================================
 echo  SERVER API BERHASIL DIJALANKAN!
 echo  - Backend Lokal : http://127.0.0.1:8000
-echo  - Akses Online  : https://temerariously-championlike-lia.ngrok-free.dev
+echo  - Akses Online  : https://trenchantly-multivane-elle.ngrok-free.dev
 echo.
 echo  Catatan: Jangan tutup 2 jendela hitam (CMD) yang muncul
 echo  agar aplikasi Android di HP tetap bisa terhubung ke server.
